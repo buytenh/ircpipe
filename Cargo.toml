@@ -4,9 +4,11 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-clap = { version = "4.2", features = ["derive"] }
-openssl = "0.10.55"
-tokio = { version = "1.39", features = ["full"] }
-tokio-openssl = "0.6.3"
-tracing = "0.1"
-tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+clap = { version = "=4.5.36", features = ["derive"] }
+openssl = "=0.10.80"
+#pin-project-lite = "=0.2.19"
+#serde_json = "=1.0.157"
+tokio = { version = "=1.51.6", features = ["full"] }
+tokio-openssl = "=0.6.5"
+tracing = "=0.1"
+tracing-subscriber = { version = "=0.3", features = ["env-filter", "json"] }
